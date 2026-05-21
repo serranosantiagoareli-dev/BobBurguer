@@ -1,0 +1,35 @@
+/* Tarea 1: */
+.ven-town:hover {
+    color: red;              
+    transform: scale(1.1);    /
+    cursor: pointer;          
+    transition: 0.2s;
+}
+
+/* Tarea 2: Configuración  */
+.burger-click:active {
+    color: orange;            
+    transform: translateY(2px); 
+}
+
+/* Tarea 3: Estilo de la imagen [cite: 32] */
+.img-burger {
+    max-width: 100%;          
+    border-radius: 15px;      
+    display: block;           
+    margin: 0 auto;           
+}
+
+/* Tarea 4: 
+/* Cuando el checkbox */
+#arroz-trigger:checked + .label-arroz + .titulo-hamburguesa {
+    color: green;             
+}
+
+
+.label-arroz {
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 10px;
+}
